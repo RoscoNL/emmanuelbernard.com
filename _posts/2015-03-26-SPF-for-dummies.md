@@ -56,7 +56,7 @@ If your list is exhaustive, use `-all` to lock things down.
 If people sending emails from your domain might use their own SMTP server, use `?all`.
 `~all` is for chickens ;)
 
-You can get a formal description of all the options at [openspf.org](http://www.openspf.org/SPF_Record_Syntax).
+You can get a formal description of all the options at [the SPF record syntax reference](https://intodns.ai/learn/spf-record-syntax).
 
 You can lookup the SPF entries for any domain by typing
 
